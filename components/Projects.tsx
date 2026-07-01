@@ -134,9 +134,11 @@ export default function Projects() {
 
               {/* Links */}
               <div style={{ display: "flex", flexDirection: "column", gap: "10px", alignItems: "flex-end" }}>
-                <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="icon-link">
-                  <Github size={15} /> GitHub
-                </a>
+                {project.githubUrl && (
+                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="icon-link">
+                    <Github size={15} /> GitHub
+                  </a>
+                )}
                 {project.liveUrl && (
                   <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="icon-link">
                     <ExternalLink size={15} /> Live Demo
