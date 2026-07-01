@@ -7,7 +7,7 @@
 
 My personal portfolio site — a modern, dark-mode, fully responsive showcase of projects, skills, and experience built with the latest web stack.
 
-🔗 **Live site:** [https://luis-portfolio-three.vercel.app/](https://luis-portfolio-three.vercel.app/)
+🔗 **Live site:** [https://hippa-compliance-one.vercel.app/](https://hippa-compliance-one.vercel.app/)
 
 ---
 
@@ -55,7 +55,7 @@ A web-based security audit tool that scans company domains for external vulnerab
 A blockchain-based audit logging system that gives small businesses an immutable, tamper-evident record of security events — designed to help SMBs meet HIPAA / SOC 2 compliance without enterprise SIEM costs.
 **Stack:** Solidity, Hardhat, MetaMask, Alchemy
 
-*(See the [Projects section](https://luis-portfolio.vercel.app/#projects) of the site for the full list.)*
+*(See the [Projects section](https://hippa-compliance-one.vercel.app/#projects) of the site for the full list.)*
 
 ---
 
