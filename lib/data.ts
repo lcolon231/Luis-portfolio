@@ -100,6 +100,21 @@ export const projects: Project[] = [
     tech: ["Solidity", "Hardhat", "MetaMask", "Alchemy"],
     githubUrl: "https://github.com/lcolon231/Nodelink-audit-log",
   },
+  {
+    number: "04",
+    title: "HIPAA Compliance Risk Assessment Platform",
+    tagline: "Guided Security Risk Assessments and safeguard tracking for medical practices",
+    description:
+      "A web application built for NodeLink Technologies' medical office clients to conduct and document the Security Risk Assessments (SRA) required under the HIPAA Security Rule. Walks practice administrators through administrative, physical, and technical safeguard checklists, tracks remediation items with owners and due dates, stores Business Associate Agreements (BAAs) with expiration alerts, and generates audit-ready compliance reports — replacing manual spreadsheet tracking with a structured, repeatable workflow.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "PDF Generation"],
+    keyFeatures: [
+      "Guided HIPAA Security Rule risk assessment covering administrative, physical, and technical safeguards",
+      "Remediation tracking with owners, due dates, and status",
+      "Business Associate Agreement (BAA) storage with expiration alerts",
+      "Audit-ready compliance report generation",
+      "Built for real medical office clients of NodeLink Technologies",
+    ],
+  },
 ];
 
 export const experience = {
