@@ -24,11 +24,19 @@ export const skillGroups = [
   },
   {
     category: "Backend & APIs",
-    skills: ["Node.js", "Python", "FastAPI", "REST API Design", "SQL / SQLite", "SQLAlchemy"],
+    skills: ["Node.js", "Python", "FastAPI", "REST API Design", "SQL / SQLite", "SQLAlchemy", "Prisma"],
+  },
+  {
+    category: "Data & Machine Learning",
+    skills: ["Pandas", "NumPy", "Scikit-learn", "GaussianNB & Decision Trees", "K-Means Clustering", "R", "Apriori Association Rules"],
+  },
+  {
+    category: "Blockchain",
+    skills: ["Solidity", "Hardhat", "Ethereum (Sepolia)", "Alchemy", "ethers.js"],
   },
   {
     category: "Cloud & Infrastructure",
-    skills: ["AWS EC2 / VPC", "IAM Policies", "CloudWatch", "Auto Scaling", "Microsoft 365", "Google Workspace"],
+    skills: ["AWS EC2 / VPC", "IAM Policies", "CloudWatch", "Auto Scaling", "Vercel", "Microsoft 365", "Google Workspace"],
   },
   {
     category: "Networking",
@@ -36,11 +44,11 @@ export const skillGroups = [
   },
   {
     category: "Security",
-    skills: ["SPF / DKIM / DMARC", "SSL / TLS", "Endpoint Protection", "Vulnerability Scanning", "DNS Security", "Security Auditing"],
+    skills: ["SPF / DKIM / DMARC", "SSL / TLS", "Endpoint Protection", "Vulnerability Scanning", "Security Auditing", "Suricata", "Zeek"],
   },
   {
     category: "Tools & Platforms",
-    skills: ["Git & GitHub", "VS Code", "Atera RMM", "SuperOps", "Acronis", "QuickBooks"],
+    skills: ["Git & GitHub", "VS Code", "PyCharm", "Atera RMM", "SuperOps", "Acronis"],
   },
 ];
 
@@ -75,6 +83,35 @@ export const projects: Project[] = [
   },
   {
     number: "02",
+    title: "NIDS Dashboard",
+    tagline: "Machine learning intrusion detection with a live Raspberry Pi sensor",
+    description:
+      "A network intrusion detection system that scores live traffic using GaussianNB, Decision Tree, and K-Means models trained on the NSL-KDD dataset, alongside a live Apriori association-rules pipeline. A Raspberry Pi 5 sensor running Suricata 7 and Zeek 8.2 (with hardened SSH) was deployed end-to-end, feeding real network traffic to the FastAPI ML backend through a custom transform script and a POST /score/live endpoint.",
+    tech: ["FastAPI", "Next.js", "Scikit-learn", "Raspberry Pi", "Suricata", "Zeek"],
+    featured: true,
+    keyFeatures: [
+      "GaussianNB, Decision Tree, and K-Means models trained on NSL-KDD",
+      "Live Apriori association-rules pipeline",
+      "Raspberry Pi 5 sensor with Suricata 7 + Zeek 8.2 and hardened SSH",
+      "Custom transform script feeding live traffic to a POST /score/live endpoint",
+    ],
+  },
+  {
+    number: "03",
+    title: "HIPAA Compliance Tracker",
+    tagline: "Compliance task tracking across HIPAA and NIST frameworks for healthcare SMBs",
+    description:
+      "A web application built for NodeLink Technologies' medical office clients that tracks 92 compliance tasks across three frameworks — the HIPAA Security Rule, the HIPAA Privacy Rule, and the NIST Cybersecurity Framework. Replaces manual spreadsheet tracking with a structured, repeatable workflow for SMB healthcare clients. Passed a full security audit with no leaked secrets and shipped with complete README and repository documentation.",
+    tech: ["Next.js 15", "TypeScript", "Prisma", "Supabase", "shadcn/ui"],
+    keyFeatures: [
+      "92 compliance tasks tracked across HIPAA Security Rule, Privacy Rule, and NIST CSF",
+      "Built for real medical office clients of NodeLink Technologies",
+      "Passed a full security audit with no leaked secrets",
+      "Complete README and repo documentation",
+    ],
+  },
+  {
+    number: "04",
     title: "NodeLink SMB Security Posture Scanner",
     tagline: "Automated external threat surface analysis for small businesses",
     description:
@@ -92,54 +129,83 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "03",
+    number: "05",
+    title: "HelpDeskPro",
+    tagline: "Full-stack IT help desk ticketing system",
+    description:
+      "A full-stack IT help desk ticketing system with role-based access control, database seed scripts, and automated smoke tests — covering the complete ticket lifecycle from submission through resolution.",
+    tech: ["FastAPI", "PostgreSQL", "React", "Vite"],
+  },
+  {
+    number: "06",
     title: "Blockchain Audit Log for SMB Security Compliance",
     tagline: "Tamper-proof audit logging powered by smart contracts",
     description:
-      "A blockchain-based audit logging system that gives small businesses an immutable, verifiable record of security-relevant events - login attempts, permission changes, configuration updates, and data access. Each even is hashed and written to an Ethereum smart contract, making the audit cryptographically tamper-evident even from privileged insiders. Designed to help SMBs meet compliance requirements (HIPAA, SOC 2) without the cost of enterprise SIEM platforms",
-    tech: ["Solidity", "Hardhat", "MetaMask", "Alchemy"],
+      "A blockchain-based audit logging system that gives small businesses an immutable, verifiable record of security-relevant events - login attempts, permission changes, configuration updates, and data access. Each event is hashed and written to an Ethereum smart contract, making the audit cryptographically tamper-evident even from privileged insiders. Designed to help SMBs meet compliance requirements (HIPAA, SOC 2) without the cost of enterprise SIEM platforms. Serves as the active prototype for my MSIT thesis.",
+    tech: ["Solidity", "Hardhat", "Ethereum", "Alchemy"],
     githubUrl: "https://github.com/lcolon231/Nodelink-audit-log",
   },
   {
-    number: "04",
-    title: "HIPAA Compliance Risk Assessment Platform",
-    tagline: "Guided Security Risk Assessments and safeguard tracking for medical practices",
+    number: "07",
+    title: "AI Coding Agent CLI",
+    tagline: "Command-line coding agent built on the Anthropic API",
     description:
-      "A web application built for NodeLink Technologies' medical office clients to conduct and document the Security Risk Assessments (SRA) required under the HIPAA Security Rule. Walks practice administrators through administrative, physical, and technical safeguard checklists, tracks remediation items with owners and due dates, stores Business Associate Agreements (BAAs) with expiration alerts, and generates audit-ready compliance reports — replacing manual spreadsheet tracking with a structured, repeatable workflow.",
-    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "PDF Generation"],
-    keyFeatures: [
-      "Guided HIPAA Security Rule risk assessment covering administrative, physical, and technical safeguards",
-      "Remediation tracking with owners, due dates, and status",
-      "Business Associate Agreement (BAA) storage with expiration alerts",
-      "Audit-ready compliance report generation",
-      "Built for real medical office clients of NodeLink Technologies",
-    ],
+      "A personal command-line coding agent built on the Anthropic API, featuring a tool-use loop that enables autonomous, multi-step implementation work across a repository.",
+    tech: ["Python", "Anthropic API"],
   },
 ];
 
-export const experience = {
-  company: "NodeLink Technologies LLC",
-  location: "Tampa, Florida (Remote)",
-  role: "Founder & IT Consultant",
-  period: "2023 — Present",
-  summary:
-    "Built NodeLink Technologies from zero — designing service offerings, building internal tooling, and establishing the technical and operational foundation of an MSP business targeting small businesses and medical offices in the Tampa Bay area.",
-  bullets: [
-    "Designed and documented scalable IT support service packages for SMBs, including tiered response SLAs and onboarding workflows",
-    "Built MSP platform infrastructure using Atera RMM and SuperOps PSA — configuring automation rules, alert thresholds, and remote access policies",
-    "Deployed and managed endpoint protection, cloud backup (Acronis), and patch management across client environments",
-    "Developed internal automation scripts (PowerShell, Python) to reduce manual IT support overhead and standardize maintenance tasks",
-    "Wrote technical SOPs, client-facing documentation, and network topology diagrams for every engagement",
-    "Configured Microsoft 365 tenants including Exchange Online, Teams, SharePoint, conditional access, and MFA policies",
-    "Designed and maintained Ubiquiti network infrastructure including VLAN segmentation, firewall rules, and wireless SSIDs for multi-site setups",
-  ],
+export type ExperienceEntry = {
+  company: string;
+  location?: string;
+  role: string;
+  badge: string;
+  period: string;
+  summary: string;
+  bullets: string[];
 };
+
+export const experience: ExperienceEntry[] = [
+  {
+    company: "NodeLink Technologies LLC",
+    location: "Tampa, Florida (Remote)",
+    role: "Founder & IT Consultant",
+    badge: "Founder",
+    period: "2026 — Present",
+    summary:
+      "Built NodeLink Technologies from zero — designing service offerings, building internal tooling, and establishing the technical and operational foundation of an MSP business targeting small businesses and medical offices in the Tampa Bay area.",
+    bullets: [
+      "Built an MSP business from zero: designed tiered-SLA service packages and onboarding workflows for SMB and medical-office clients",
+      "Built platform infrastructure on Atera RMM and SuperOps PSA, configuring automation rules, alert thresholds, and remote access policies",
+      "Deployed and managed endpoint protection, cloud backup (Acronis), and patch management across client environments",
+      "Developed PowerShell and Python automation scripts to reduce manual IT support overhead and standardize maintenance",
+      "Configured Microsoft 365 tenants (Exchange Online, Teams, SharePoint, conditional access, MFA policies)",
+      "Designed and maintained Ubiquiti network infrastructure, including VLAN segmentation and multi-site firewall rules",
+      "Researched HIPAA-as-a-Service bundle models and the Tampa EHR landscape to position NodeLink for healthcare clients",
+    ],
+  },
+  {
+    company: "United States Army",
+    role: "Power Generation Equipment Repairer (91D)",
+    badge: "Military",
+    period: "2015 — 2023",
+    summary:
+      "Eight years of active-duty service maintaining mission-critical power-generation equipment in field and deployed environments, with supervisory and technical leadership responsibilities.",
+    bullets: [
+      "Performed field and sustainment-level maintenance and overhaul on tactical, utility, and precise power-generation sets, internal combustion engines, and associated equipment up through 200KW",
+      "Repaired and overhauled starters, alternators, generators, fuel injectors, voltage regulators, switches, and control circuits",
+      "Supervised lower-grade soldiers and provided technical guidance on servicing, troubleshooting, and repair procedures",
+      "Maintained accountability and readiness of mission-critical equipment under strict documentation and safety standards in field and deployed environments",
+    ],
+  },
+];
 
 export const education = [
   {
     degree: "Master of Science in Information Technology",
     school: "University of West Florida",
-    detail: "Expected Completion: 2026",
+    detail:
+      "Expected Completion: 2026 · Thesis: blockchain-based audit log prototype for SMB security compliance (Design Science Research methodology)",
     status: "In Progress",
     courses: [
       "Cloud Computing",

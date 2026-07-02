@@ -93,9 +93,10 @@ export default function Hero() {
           maxWidth: "580px", margin: "0 auto 44px",
           animation: "fadeUp 0.6s ease 0.3s both",
         }}>
-          I build practical software for security, automation, and cloud infrastructure —
-          combining full-stack development with real-world experience running IT systems
-          for businesses. Currently finishing my MSIT and looking for my next challenge.
+          I build applications end-to-end with Next.js, TypeScript, React, and FastAPI —
+          with work spanning machine learning, blockchain, and secure API design, shaped by
+          a background in systems, networking, and security. Currently finishing my MSIT
+          and looking for my next challenge.
         </p>
 
         {/* CTA Buttons */}
