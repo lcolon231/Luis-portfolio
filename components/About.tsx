@@ -7,7 +7,7 @@ const pillars = [
   {
     icon: <Code2 size={18} />,
     title: "Software Development",
-    desc: "Full-stack apps with Next.js, TypeScript, FastAPI, and REST APIs — focused on practical, deployable products.",
+    desc: "Full-stack apps with Next.js, TypeScript, FastAPI, and REST APIs — plus machine learning and blockchain projects built end-to-end.",
   },
   {
     icon: <Shield size={18} />,
@@ -75,7 +75,8 @@ export default function About() {
             <span style={{ color: "var(--purple-light)", fontWeight: 600 }}>NodeLink Technologies LLC</span>,
             I&apos;ve designed IT support systems, built MSP workflows from scratch, and developed tools that
             real businesses depend on — giving me the kind of production experience most junior developers
-            don&apos;t have until year three on the job.
+            don&apos;t have until year three on the job. Before that, eight years in the U.S. Army as a
+            power-generation equipment repairer taught me to troubleshoot mission-critical systems under pressure.
           </p>
           <p className="reveal reveal-d4" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85 }}>
             My edge: I can ship full-stack features{" "}
