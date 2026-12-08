@@ -86,9 +86,9 @@ export default function Projects() {
               {/* Content */}
               <div>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", marginBottom: "5px" }}>
-                  <span style={{ color: "var(--text)", fontWeight: 800, fontSize: "1.1rem", letterSpacing: "-0.02em" }}>
+                  <h3 style={{ color: "var(--text)", fontWeight: 800, fontSize: "1.1rem", letterSpacing: "-0.02em" }}>
                     {project.title}
-                  </span>
+                  </h3>
                   {project.featured && (
                     <span style={{
                       background: "rgba(132,78,238,0.12)", border: "1px solid rgba(132,78,238,0.25)",
@@ -135,13 +135,25 @@ export default function Projects() {
               {/* Links */}
               <div style={{ display: "flex", flexDirection: "column", gap: "10px", alignItems: "flex-end" }}>
                 {project.githubUrl && (
-                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="icon-link">
-                    <Github size={15} /> GitHub
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="icon-link"
+                    aria-label={`View ${project.title} source on GitHub`}
+                  >
+                    <Github size={15} aria-hidden="true" /> GitHub
                   </a>
                 )}
                 {project.liveUrl && (
-                  <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="icon-link">
-                    <ExternalLink size={15} /> Live Demo
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="icon-link"
+                    aria-label={`View ${project.title} live demo`}
+                  >
+                    <ExternalLink size={15} aria-hidden="true" /> Live Demo
                   </a>
                 )}
               </div>

@@ -7,7 +7,7 @@ const pillars = [
   {
     icon: <Code2 size={18} />,
     title: "Software Development",
-    desc: "Full-stack apps with Next.js, TypeScript, FastAPI, and REST APIs — plus machine learning and blockchain projects built end-to-end.",
+    desc: "Full-stack apps with Next.js, TypeScript, FastAPI, and REST APIs — plus a Go endpoint agent, AI agent security tooling, and machine learning projects built end-to-end.",
   },
   {
     icon: <Shield size={18} />,
@@ -67,7 +67,7 @@ export default function About() {
           </h2>
           <p className="reveal reveal-d2" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85, marginBottom: "18px" }}>
             I&apos;m <strong style={{ color: "#888", fontWeight: 600 }}>Luis Alberto Colón</strong> — a software developer
-            and IT professional finishing my Master&apos;s in Information Technology at the University of West Florida.
+            and IT professional with a Master&apos;s in Information Technology from the University of West Florida.
             I write code that solves real problems, and I understand the infrastructure it runs on.
           </p>
           <p className="reveal reveal-d3" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85, marginBottom: "18px" }}>

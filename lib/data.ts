@@ -54,6 +54,7 @@ export const skillGroups = [
 
 export type Project = {
   number: string;
+  slug?: string;
   title: string;
   tagline: string;
   description: string;
@@ -62,96 +63,70 @@ export type Project = {
   liveUrl?: string;
   featured?: boolean;
   keyFeatures?: string[];
+  // Screenshot path under /public. Not rendered by the card yet.
+  image?: string;
 };
 
+// Array order is display order.
 export const projects: Project[] = [
   {
     number: "01",
-    title: "ClientPulse",
-    tagline: "Multi-tenant MSP monitoring dashboard with database-level security",
+    slug: "nodelink-operations",
+    title: "NodeLink Operations: RMM Endpoint Management Platform",
+    tagline: "Production remote monitoring and management platform for a healthcare-focused MSP",
     description:
-      "A production-ready SaaS dashboard for Managed Service Providers (MSPs) to monitor client health, ticket queues, and SLA metrics through a centralized pane. Data isolation is strictly enforced at the database layer using PostgreSQL Row-Level Security (RLS), ensuring robust multi-tenancy. Built with a modern stack featuring schema-first validation, automated CSV parsing, and secure PKCE authentication flows.",
-    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL RLS", "Prisma", "Tailwind CSS", "Zod"],
+      "A production remote monitoring and management (RMM) platform built for NodeLink Technologies, an MSP serving medical offices and small clinics. A cross-platform Go endpoint agent authenticates with mTLS and JWT and only executes Ed25519-signed command envelopes. A Next.js operator dashboard handles endpoint monitoring, alerting, Windows patch management, remote scripting, and HIPAA audit evidence, with an embedded AI assistant built in.",
+    tech: ["Go", "Next.js", "React", "TypeScript", "Tailwind", "mTLS", "JWT", "Ed25519", "HIPAA"],
+    githubUrl: "https://github.com/lcolon231/rmm-agent",
     featured: true,
     keyFeatures: [
-      "Multi-tenant architecture with Postgres Row-Level Security (RLS)",
-      "Real-time client health monitoring (Devices, Tickets, Backups)",
-      "SLA metric tracking and enforcement",
-      "Secure authentication via Supabase (PKCE flow)",
-      "Schema-first validation with Zod and Prisma",
+      "Cross-platform endpoint agent written in Go",
+      "mTLS/JWT authentication with Ed25519-signed command envelopes",
+      "Next.js operator dashboard for monitoring, alerting, Windows patching, remote scripting, and HIPAA audit evidence",
+      "Embedded AI assistant built into the operator dashboard",
+      "Validated with a multi-day soak test and documented in an operational runbook",
     ],
+    // TODO: add screenshot
+    image: "/images/projects/nodelink-operations.png",
   },
   {
     number: "02",
-    title: "NIDS Dashboard",
-    tagline: "Machine learning intrusion detection with a live Raspberry Pi sensor",
+    slug: "msit-capstone",
+    title: "MSIT Capstone: AI Agent Tool-Call Containment Monitor",
+    tagline: "Runtime monitor that contains what an AI agent can do with its tools",
     description:
-      "A network intrusion detection system that scores live traffic using GaussianNB, Decision Tree, and K-Means models trained on the NSL-KDD dataset, alongside a live Apriori association-rules pipeline. A Raspberry Pi 5 sensor running Suricata 7 and Zeek 8.2 (with hardened SSH) was deployed end-to-end, feeding real network traffic to the FastAPI ML backend through a custom transform script and a POST /score/live endpoint.",
-    tech: ["FastAPI", "Next.js", "Scikit-learn", "Raspberry Pi", "Suricata", "Zeek"],
+      "My graduate capstone (CIS 6950, University of West Florida): a runtime monitor that sits between an AI agent and its tools. A YAML policy engine with schema validation decides what each tool call may do, a sequence state machine detects multi-step kill-chain patterns modeled on an RMM attack scenario, and every decision lands in a tamper-evident audit log. Ships with an agent loop, a web console, and an evaluation harness that runs scenario suites against locally hosted models through Ollama.",
+    tech: ["Python", "AI Safety", "LLM Agents", "Policy Engine", "Ollama", "Security Monitoring"],
+    githubUrl: "https://github.com/lcolon231/MSIT-Capstone",
     featured: true,
     keyFeatures: [
-      "GaussianNB, Decision Tree, and K-Means models trained on NSL-KDD",
-      "Live Apriori association-rules pipeline",
-      "Raspberry Pi 5 sensor with Suricata 7 + Zeek 8.2 and hardened SSH",
-      "Custom transform script feeding live traffic to a POST /score/live endpoint",
+      "YAML policy engine with schema validation",
+      "Sequence state machine that detects multi-step kill-chain patterns (modeled on an RMM attack scenario)",
+      "Tamper-evident audit logging",
+      "Agent loop and web console",
+      "Evaluation harness (python -m src.eval.run) that runs scenario suites against local models via Ollama",
     ],
+    // TODO: add screenshot
+    image: "/images/projects/msit-capstone.png",
   },
   {
     number: "03",
-    title: "HIPAA Compliance Tracker",
-    tagline: "Compliance task tracking across HIPAA and NIST frameworks for healthcare SMBs",
+    slug: "nids-dashboard",
+    title: "NIDS Dashboard: Raspberry Pi Network Intrusion Detection",
+    tagline: "Machine learning intrusion detection with a live Raspberry Pi sensor",
     description:
-      "A web application built for NodeLink Technologies' medical office clients that tracks 92 compliance tasks across three frameworks — the HIPAA Security Rule, the HIPAA Privacy Rule, and the NIST Cybersecurity Framework. Replaces manual spreadsheet tracking with a structured, repeatable workflow for SMB healthcare clients. Passed a full security audit with no leaked secrets and shipped with complete README and repository documentation.",
-    tech: ["Next.js 15", "TypeScript", "Prisma", "Supabase", "shadcn/ui"],
-    keyFeatures: [
-      "92 compliance tasks tracked across HIPAA Security Rule, Privacy Rule, and NIST CSF",
-      "Built for real medical office clients of NodeLink Technologies",
-      "Passed a full security audit with no leaked secrets",
-      "Complete README and repo documentation",
-    ],
-  },
-  {
-    number: "04",
-    title: "NodeLink SMB Security Posture Scanner",
-    tagline: "Automated external threat surface analysis for small businesses",
-    description:
-      "A web-based security audit tool that scans a company domain for real external vulnerabilities: email authentication gaps (SPF/DKIM/DMARC), SSL/TLS misconfigurations, exposed ports, HTTP header weaknesses, and DNS hygiene issues. Calculates a weighted risk score and generates a branded PDF report — giving SMBs actionable security intelligence without hiring a consultant. Built as a lead-gen tool for NodeLink Technologies MSP prospects.",
-    tech: ["Next.js", "TypeScript", "Node.js", "DNS Lookups", "PDF Generation", "REST API"],
-    githubUrl: "https://github.com/lcolon231/nodelink-security-scanner",
-    liveUrl: "https://nodelink-security-scanner.vercel.app/",
+      "A network intrusion detection system that scores live traffic using GaussianNB, Decision Tree, and K-Means models trained on the NSL-KDD dataset, alongside a live Apriori association-rules pipeline. A Raspberry Pi 5 sensor running Suricata 7 and Zeek 8.2 (with hardened SSH) was deployed end-to-end, feeding real network traffic through a custom zeek_to_nslkdd.py transform to the FastAPI ML backend's /score/live endpoint, with results surfaced in a Next.js dashboard.",
+    tech: ["Python", "FastAPI", "Next.js", "Suricata", "Zeek", "scikit-learn", "Raspberry Pi", "Network Security"],
+    githubUrl: "https://github.com/lcolon231/nids-dashboard",
     featured: true,
     keyFeatures: [
-      "Automated DNS security audits (SPF, DKIM, DMARC)",
-      "SSL/TLS configuration and certificate validation",
-      "Network port scanning and service identification",
-      "Automated PDF report generation with risk scoring",
-      "Lead-generation workflow for MSP services",
+      "Raspberry Pi 5 sensor running Suricata 7 and Zeek 8.2",
+      "Custom zeek_to_nslkdd.py transform converts live Zeek traffic into NSL-KDD feature vectors",
+      "GaussianNB, Decision Tree, and K-Means models trained on NSL-KDD score live traffic",
+      "FastAPI backend with a /score/live endpoint and a Next.js frontend dashboard",
     ],
-  },
-  {
-    number: "05",
-    title: "HelpDeskPro",
-    tagline: "Full-stack IT help desk ticketing system",
-    description:
-      "A full-stack IT help desk ticketing system with role-based access control, database seed scripts, and automated smoke tests — covering the complete ticket lifecycle from submission through resolution.",
-    tech: ["FastAPI", "PostgreSQL", "React", "Vite"],
-  },
-  {
-    number: "06",
-    title: "Blockchain Audit Log for SMB Security Compliance",
-    tagline: "Tamper-proof audit logging powered by smart contracts",
-    description:
-      "A blockchain-based audit logging system that gives small businesses an immutable, verifiable record of security-relevant events - login attempts, permission changes, configuration updates, and data access. Each event is hashed and written to an Ethereum smart contract, making the audit cryptographically tamper-evident even from privileged insiders. Designed to help SMBs meet compliance requirements (HIPAA, SOC 2) without the cost of enterprise SIEM platforms. Serves as the active prototype for my MSIT thesis.",
-    tech: ["Solidity", "Hardhat", "Ethereum", "Alchemy"],
-    githubUrl: "https://github.com/lcolon231/Nodelink-audit-log",
-  },
-  {
-    number: "07",
-    title: "AI Coding Agent CLI",
-    tagline: "Command-line coding agent built on the Anthropic API",
-    description:
-      "A personal command-line coding agent built on the Anthropic API, featuring a tool-use loop that enables autonomous, multi-step implementation work across a repository.",
-    tech: ["Python", "Anthropic API"],
+    // TODO: add screenshot
+    image: "/images/projects/nids-dashboard.png",
   },
 ];
 
@@ -205,8 +180,8 @@ export const education = [
     degree: "Master of Science in Information Technology",
     school: "University of West Florida",
     detail:
-      "Expected Completion: 2026 · Thesis: blockchain-based audit log prototype for SMB security compliance (Design Science Research methodology)",
-    status: "In Progress",
+      "Completed December 2026 · Capstone (CIS 6950): AI agent tool-call containment monitor",
+    status: "Completed",
     courses: [
       "Cloud Computing",
       "Cybersecurity Fundamentals",
@@ -219,8 +194,8 @@ export const education = [
   },
   {
     degree: "Bachelor of Science in Information Technology",
-    school: "NUC University — Puerto Rico",
-    detail: "Minor in Software Analysis & Development",
+    school: "Northbridge University (formerly National University College) — Puerto Rico",
+    detail: "Minor in Software Development and Analysis",
     status: "Completed",
     courses: [
       "Software Development",
