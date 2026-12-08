@@ -66,16 +66,16 @@ export default function About() {
             <span style={{ color: "#333" }}>IT operator second.</span>
           </h2>
           <p className="reveal reveal-d2" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85, marginBottom: "18px" }}>
-            I&apos;m <strong style={{ color: "#888", fontWeight: 600 }}>Luis Alberto Colón</strong> — a software developer
-            and IT professional with a Master&apos;s in Information Technology from the University of West Florida.
-            I write code that solves real problems, and I understand the infrastructure it runs on.
+            I&apos;m <strong style={{ color: "#888", fontWeight: 600 }}>Luis Alberto Colón</strong>, a Development
+            Programmer Analyst at Citi, where I build infrastructure, tooling, and monitoring for an AI-driven
+            software development lifecycle. I hold a Master&apos;s in Information Technology from the University
+            of West Florida. I write code that solves real problems, and I understand the infrastructure it runs on.
           </p>
           <p className="reveal reveal-d3" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85, marginBottom: "18px" }}>
             Through founding{" "}
             <span style={{ color: "var(--purple-light)", fontWeight: 600 }}>NodeLink Technologies LLC</span>,
             I&apos;ve designed IT support systems, built MSP workflows from scratch, and developed tools that
-            real businesses depend on — giving me the kind of production experience most junior developers
-            don&apos;t have until year three on the job. Before that, eight years in the U.S. Army as a
+            real businesses depend on. Before that, eight years in the U.S. Army as a
             power-generation equipment repairer taught me to troubleshoot mission-critical systems under pressure.
           </p>
           <p className="reveal reveal-d4" style={{ color: "#5c5c5c", fontSize: "0.975rem", lineHeight: 1.85 }}>
