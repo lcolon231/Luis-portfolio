@@ -94,9 +94,9 @@ export default function Hero() {
           animation: "fadeUp 0.6s ease 0.3s both",
         }}>
           I build applications end-to-end with Next.js, TypeScript, React, and FastAPI —
-          with work spanning machine learning, blockchain, and secure API design, shaped by
-          a background in systems, networking, and security. Currently finishing my MSIT
-          and looking for my next challenge.
+          with work spanning endpoint management, AI agent security, and machine learning, shaped by
+          a background in systems, networking, and security. I recently earned my MSIT
+          and am looking for my next challenge.
         </p>
 
         {/* CTA Buttons */}

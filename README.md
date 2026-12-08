@@ -7,13 +7,13 @@
 
 My personal portfolio site — a modern, dark-mode, fully responsive showcase of projects, skills, and experience built with the latest web stack.
 
-🔗 **Live site:** [https://hippa-compliance-one.vercel.app/](https://hippa-compliance-one.vercel.app/)
+🔗 **Live site:** [https://luis-portfolio-three.vercel.app/](https://luis-portfolio-three.vercel.app/)
 
 ---
 
 ## About
 
-I'm a software developer and IT professional finishing my Master's in Information Technology at the University of West Florida. I founded [NodeLink Technologies LLC](https://nodelinktechnologies.com), an MSP serving small businesses and medical offices in the Tampa Bay area.
+I'm a software developer and IT professional with a Master's in Information Technology from the University of West Florida. I founded [NodeLink Technologies LLC](https://nodelinktechnologies.com), an MSP serving small businesses and medical offices in the Tampa Bay area.
 
 This site is both a portfolio and a working example of how I build things: practical, well-structured, and shipped end-to-end.
 
@@ -23,7 +23,7 @@ This site is both a portfolio and a working example of how I build things: pract
 
 - 🎨 Modern dark-mode design with purple accent and smooth scroll animations
 - 📱 Fully responsive across mobile, tablet, and desktop
-- ⚡ Static-generated for fast load times (~113 KB first load JS)
+- ⚡ Static-generated for fast load times (~122 KB first load JS)
 - 📬 Working contact form via Formspree
 - 🔍 SEO-optimized with sitemap, robots.txt, and OpenGraph metadata
 - ♿ Semantic HTML and keyboard-navigable
@@ -47,15 +47,22 @@ This site is both a portfolio and a working example of how I build things: pract
 
 ## Featured Projects
 
-### 🔒 NodeLink SMB Security Posture Scanner
-A web-based security audit tool that scans company domains for external vulnerabilities (SPF/DKIM/DMARC, SSL/TLS, exposed ports, DNS hygiene) and generates a branded PDF report.
-**Stack:** Next.js, TypeScript, Node.js, DNS lookups, PDF generation
+### 🖥️ NodeLink Operations: RMM Endpoint Management Platform
+A production remote monitoring and management platform for NodeLink Technologies, an MSP serving medical offices and small clinics. A cross-platform Go endpoint agent with mTLS/JWT authentication and Ed25519-signed command envelopes, plus a Next.js operator dashboard for monitoring, alerting, Windows patching, remote scripting, HIPAA audit evidence, and an embedded AI assistant.
+**Stack:** Go, Next.js, React, TypeScript, Tailwind, mTLS, JWT, Ed25519
+**Repo:** [lcolon231/rmm-agent](https://github.com/lcolon231/rmm-agent)
 
-### ⛓️ Blockchain Audit Log for SMB Security Compliance
-A blockchain-based audit logging system that gives small businesses an immutable, tamper-evident record of security events — designed to help SMBs meet HIPAA / SOC 2 compliance without enterprise SIEM costs.
-**Stack:** Solidity, Hardhat, MetaMask, Alchemy
+### 🛡️ MSIT Capstone: AI Agent Tool-Call Containment Monitor
+My graduate capstone (CIS 6950, University of West Florida): a runtime monitor that contains what an AI agent can do with its tools. A YAML policy engine with schema validation, a sequence state machine that detects multi-step kill-chain patterns, tamper-evident audit logging, and an evaluation harness that runs scenario suites against local models through Ollama.
+**Stack:** Python, LLM Agents, Ollama
+**Repo:** [lcolon231/MSIT-Capstone](https://github.com/lcolon231/MSIT-Capstone)
 
-*(See the [Projects section](https://hippa-compliance-one.vercel.app/#projects) of the site for the full list.)*
+### 📡 NIDS Dashboard: Raspberry Pi Network Intrusion Detection
+A network intrusion detection system on a Raspberry Pi 5 running Suricata 7 and Zeek 8.2. A custom `zeek_to_nslkdd.py` transform turns live Zeek traffic into NSL-KDD feature vectors, scored by GaussianNB, Decision Tree, and K-Means models through a FastAPI `/score/live` endpoint and shown in a Next.js dashboard.
+**Stack:** Python, FastAPI, Next.js, scikit-learn, Suricata, Zeek, Raspberry Pi
+**Repo:** [lcolon231/nids-dashboard](https://github.com/lcolon231/nids-dashboard)
+
+*(See the [Projects section](https://luis-portfolio-three.vercel.app/#projects) of the site for details.)*
 
 ---
 

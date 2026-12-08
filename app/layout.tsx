@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Luis Alberto Colón",
   },
   description:
-    "Software developer and IT professional specializing in cloud security, automation, blockchain, and MSP tooling. Founder of NodeLink Technologies. Open to junior developer, cloud, and cybersecurity roles.",
+    "Software developer and IT professional specializing in cloud security, automation, AI agent security, and MSP tooling. Founder of NodeLink Technologies. Open to junior developer, cloud, and cybersecurity roles.",
   keywords: [
     "Luis Alberto Colón",
     "Software Developer",
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
     "Cybersecurity",
     "AWS",
     "Next.js",
-    "Blockchain",
-    "Solidity",
+    "Go",
+    "Network Security",
     "MSP",
     "Tampa Florida",
   ],
