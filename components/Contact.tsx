@@ -40,7 +40,7 @@ export default function Contact() {
         <span className="section-label reveal">Contact</span>
         <h2 className="section-title reveal reveal-d1">Let&apos;s work together</h2>
         <p className="section-sub reveal reveal-d2">
-          I&apos;m actively looking for junior developer, cloud, and IT roles — and always open to interesting projects. Reach out and let&apos;s talk.
+          I&apos;m always open to interesting projects and conversations. Reach out and let&apos;s talk.
         </p>
 
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "80px", marginTop: "56px" }} className="contact-grid">
@@ -58,7 +58,7 @@ export default function Contact() {
             ))}
             <p className="reveal reveal-d4" style={{ color: "var(--muted2)", fontSize: "0.85rem", marginTop: "28px", display: "flex", alignItems: "center", gap: "6px" }}>
               <MapPin size={14} style={{ color: "var(--purple)" }} />
-              {siteConfig.location} — open to remote &amp; hybrid roles
+              {siteConfig.location}
             </p>
           </div>
 

@@ -38,7 +38,7 @@ export default function Hero() {
       {/* Content */}
       <div style={{ position: "relative", zIndex: 1, maxWidth: "760px" }}>
 
-        {/* Availability badge */}
+        {/* Current role badge */}
         <div style={{
           display: "inline-flex", alignItems: "center", gap: "8px",
           background: "rgba(132,78,238,0.08)",
@@ -54,7 +54,7 @@ export default function Hero() {
             animation: "pulseDot 2.5s ease-in-out infinite",
           }} />
           <span style={{ fontSize: "0.72rem", fontWeight: 600, color: "var(--purple-light)", letterSpacing: "0.06em" }}>
-            Open to Junior Developer &amp; IT Roles
+            Development Programmer Analyst at Citi · Founder of NodeLink Technologies
           </span>
         </div>
 
@@ -95,8 +95,7 @@ export default function Hero() {
         }}>
           I build applications end-to-end with Next.js, TypeScript, React, and FastAPI —
           with work spanning endpoint management, AI agent security, and machine learning, shaped by
-          a background in systems, networking, and security. I recently earned my MSIT
-          and am looking for my next challenge.
+          a background in systems, networking, and security.
         </p>
 
         {/* CTA Buttons */}

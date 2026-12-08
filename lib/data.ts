@@ -142,6 +142,21 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
+    company: "Citi",
+    role: "Development Programmer Analyst",
+    badge: "Full-Time",
+    period: "November 2026 — Present",
+    summary:
+      "Build and maintain the infrastructure, internal tools, and monitoring systems that support Citi's AI-driven software development lifecycle.",
+    bullets: [
+      "Develop and maintain infrastructure, tooling, and monitoring for an enterprise AI-driven SDLC program",
+      "Plan, estimate, and build applications and model-supporting systems across analysis, design, construction, testing, and implementation",
+      "Provide user and operational support for applications. Analyze complex issues and evaluate system and business processes against industry standards",
+      "Recommend and implement security measures based on post-implementation analysis",
+      "Help define operating standards and processes, consult with partner technology teams, and support compliance with firm policy and regulatory requirements",
+    ],
+  },
+  {
     company: "NodeLink Technologies LLC",
     location: "Tampa, Florida (Remote)",
     role: "Founder & IT Consultant",

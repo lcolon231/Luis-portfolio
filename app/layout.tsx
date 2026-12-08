@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     template: "%s | Luis Alberto Colón",
   },
   description:
-    "Software developer and IT professional specializing in cloud security, automation, AI agent security, and MSP tooling. Founder of NodeLink Technologies. Open to junior developer, cloud, and cybersecurity roles.",
+    "Development Programmer Analyst at Citi, building infrastructure, tooling, and monitoring for an AI-driven software development lifecycle. Founder of NodeLink Technologies, an IT and compliance services company for small businesses and medical offices in Tampa.",
   keywords: [
     "Luis Alberto Colón",
     "Software Developer",
-    "Junior Developer",
+    "Development Programmer Analyst",
     "IT Professional",
     "Cloud Engineer",
     "Cybersecurity",
@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: "Luis Alberto Colón — Software Developer & IT Professional",
     description:
-      "I build practical software for security, automation, and cloud infrastructure. Open to junior developer, cloud, and cybersecurity roles.",
+      "Development Programmer Analyst at Citi and founder of NodeLink Technologies. I build practical software for security, automation, and cloud infrastructure.",
     siteName: "Luis Alberto Colón",
   },
   twitter: {
     card: "summary_large_image",
     title: "Luis Alberto Colón — Software Developer & IT Professional",
     description:
-      "I build practical software for security, automation, and cloud infrastructure.",
+      "Development Programmer Analyst at Citi and founder of NodeLink Technologies. I build practical software for security, automation, and cloud infrastructure.",
   },
   robots: {
     index: true,
